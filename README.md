@@ -11,6 +11,12 @@ Turn on and rotate to choose the time. The predefined durations are 25:00, 10:00
 > minor hardware issue yet. The device should wave just when it needs to buzz, but will actually wake up a bit earlier and show a countdown of a
 > few seconds until it vibrates. I have not dug into it because it is a nice "feature".
 
+> [!IMPORTANT]
+> Sometimes the first run will have a weird very long int instead of the expected seconds, and the system will hang. Restart, it will work fine
+> after that. No idea why this is happening, and is not consistent enough to reproduce.
+
+https://github.com/user-attachments/assets/796d96e7-a30f-4701-a05d-ba0b1be1d818
+
 ## Installation
 
 You need to flash (with [m5burner](https://docs.m5stack.com/en/uiflow/m5burner/intro)) UIFlow2 2.3.3 or 2.3.4 on your M5Stack (without the UI or
